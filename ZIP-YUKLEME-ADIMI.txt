@@ -1,0 +1,10 @@
+RHSMM site package upload
+
+The repository has an automatic extraction workflow.
+
+1. Upload the ZIP file named RHSMM_GitHub_Pages_Yukleme_Dosyaları.zip to the repository root (same level as index.html).
+2. Commit the upload to the main branch.
+3. GitHub Actions will extract the ZIP, place the 30 article pages and supporting files in their folders, remove the ZIP, and commit the extracted files.
+
+Do not extract the ZIP before uploading. Do not put it inside a subfolder.
+Workflow: .github/workflows/unpack-site-zip.yml
