@@ -2,9 +2,6 @@ name: Extract uploaded RHSMM package
 on:
   push:
     branches: [main]
-    paths:
-      - '*.zip'
-      - '.github/workflows/extract-package.yml'
   workflow_dispatch:
 permissions:
   contents: write
