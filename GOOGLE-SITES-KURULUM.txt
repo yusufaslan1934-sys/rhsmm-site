@@ -1,0 +1,10 @@
+GOOGLE SITES'E EKLEME
+
+1) Önce GitHub Pages'i etkinleştirin.
+2) Site adresiniz: https://yusufaslan1934-sys.github.io/rhsmm-site/
+3) Google Sites düzenleyicisinde Ekle > Yerleştir > URL seçin.
+4) Site adresini yapıştırın ve Ekle'ye basın.
+5) Gömülü alanı sayfanın genişliğine yayarak yüksekliğini artırın.
+6) Google Sites sayfasını yayınlayın.
+
+Günlük makale otomasyonu GitHub Actions üzerinden yürür. Actions sekmesinden Daily article publishing iş akışını ilk kez manuel başlatın. Sonrasında her gün 09:00 Türkiye saatinde çalışır.
