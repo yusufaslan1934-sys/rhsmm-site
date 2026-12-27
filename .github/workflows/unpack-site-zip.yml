@@ -3,9 +3,6 @@ name: Unpack RHSMM site package
 on:
   push:
     branches: [main]
-    paths:
-      - "RHSMM_GitHub_Pages_Yukleme_Dosyaları.zip"
-      - "rhsmm-site-package.zip"
   workflow_dispatch:
 
 permissions:
