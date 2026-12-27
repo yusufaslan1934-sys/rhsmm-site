@@ -2,6 +2,7 @@ name: Unpack RHSMM site package
 
 on:
   push:
+    branches: [main]
     paths:
       - "RHSMM_GitHub_Pages_Yukleme_Dosyaları.zip"
       - "rhsmm-site-package.zip"
@@ -18,19 +19,40 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Extract site package
+      - name: Extract site package without replacing workflows
         run: |
           set -e
-          if [ -f "RHSMM_GitHub_Pages_Yukleme_Dosyaları.zip" ]; then
-            PACKAGE="RHSMM_GitHub_Pages_Yukleme_Dosyaları.zip"
-          elif [ -f "rhsmm-site-package.zip" ]; then
-            PACKAGE="rhsmm-site-package.zip"
-          else
-            echo "No RHSMM ZIP package found."
-            exit 1
-          fi
-          unzip -o "$PACKAGE" -d .
-          rm -f "$PACKAGE"
+          python - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          import shutil
+          archives = [
+              Path("RHSMM_GitHub_Pages_Yukleme_Dosyaları.zip"),
+              Path("rhsmm-site-package.zip"),
+          ]
+          archive = next((p for p in archives if p.exists()), None)
+          if archive is None:
+              raise SystemExit("No RHSMM ZIP package found.")
+          stage = Path("/tmp/rhsmm-package")
+          shutil.rmtree(stage, ignore_errors=True)
+          stage.mkdir(parents=True)
+          with ZipFile(archive) as z:
+              bad = z.testzip()
+              if bad:
+                  raise SystemExit(f"Corrupt ZIP member: {bad}")
+              z.extractall(stage)
+          for item in stage.iterdir():
+              if item.name == ".github":
+                  print("Keeping repository-managed .github workflows unchanged.")
+                  continue
+              target = Path(item.name)
+              if item.is_dir():
+                  shutil.copytree(item, target, dirs_exist_ok=True)
+              else:
+                  shutil.copy2(item, target)
+          archive.unlink()
+          print("RHSMM package extracted; archive removed.")
+          PY
       - name: Commit extracted site files
         run: |
           git config user.name "github-actions[bot]"
