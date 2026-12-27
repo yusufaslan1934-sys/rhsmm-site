@@ -19,7 +19,7 @@ jobs:
       - name: Publish one article
         run: python scripts/publish_daily.py
         env:
-          START_DATE: '2026-12-28'
+          START_DATE: '2026-12-27'
       - name: Commit publication state
         run: |
           git config user.name 'github-actions[bot]'
