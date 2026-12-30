@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
+
 Sitemap: https://yusufaslan1934-sys.github.io/rhsmm-site/sitemap.xml
+Sitemap: https://yusufaslan1934-sys.github.io/rhsmm-site/sitemap-alt.xml
