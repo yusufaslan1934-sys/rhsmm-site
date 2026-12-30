@@ -18,7 +18,7 @@ Google Sites'te **Ekle → Yerleştir → URL** yolunu izleyip yukarıdaki GitHu
 
 ## Dosya yapısı
 - `index.html`: ana sayfa ve makale arşivi
-- `style.css`: RHSMM tasarımı
+- `style.css`: https://rhsmm.com tasarımı
 - `script.js`: arama ve yayınlanan makaleleri listeleme
 - `articles/`: 30 ayrı makale sayfası
 - `data/published.json`: yayın durumu
