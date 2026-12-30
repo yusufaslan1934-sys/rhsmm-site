@@ -12,183 +12,183 @@
   "articles": [
     {
       "id": 1,
-      "slug": "makale-01",
+      "slug": "ucuz-smm-panel-secimi",
       "title": "Ucuz SMM Panel Seçimi: Fiyatı Değil, Toplam Değeri Karşılaştırın",
-      "url": "articles/makale-01.html"
+      "url": "articles/ucuz-smm-panel-secimi.html"
     },
     {
       "id": 2,
-      "slug": "makale-02",
+      "slug": "en-ucuz-smm-panel-secerken-dikkat-edilecekler",
       "title": "En Ucuz SMM Panel Ararken Bakılması Gereken 8 Ölçüt",
-      "url": "articles/makale-02.html"
+      "url": "articles/en-ucuz-smm-panel-secerken-dikkat-edilecekler.html"
     },
     {
       "id": 3,
-      "slug": "makale-03",
+      "slug": "en-iyi-smm-panel-hangisi",
       "title": "En İyi SMM Panel Hangisi? İhtiyaca Göre Değerlendirme Rehberi",
-      "url": "articles/makale-03.html"
+      "url": "articles/en-iyi-smm-panel-hangisi.html"
     },
     {
       "id": 4,
-      "slug": "makale-04",
+      "slug": "guvenilir-smm-panel-nasil-anlasilir",
       "title": "Güvenilir SMM Panel Nasıl Anlaşılır? Satın Alma Öncesi Kontroller",
-      "url": "articles/makale-04.html"
+      "url": "articles/guvenilir-smm-panel-nasil-anlasilir.html"
     },
     {
       "id": 5,
-      "slug": "makale-05",
+      "slug": "turkiye-smm-panel-turkce-destek-ve-odeme",
       "title": "Türkiye SMM Panel Arayışında Türkçe Destek ve Ödeme Süreci",
-      "url": "articles/makale-05.html"
+      "url": "articles/turkiye-smm-panel-turkce-destek-ve-odeme.html"
     },
     {
       "id": 6,
-      "slug": "makale-06",
+      "slug": "turk-smm-panel-secimi",
       "title": "Türk SMM Panel Seçerken Dil, Şeffaflık ve Destek",
-      "url": "articles/makale-06.html"
+      "url": "articles/turk-smm-panel-secimi.html"
     },
     {
       "id": 7,
-      "slug": "makale-07",
+      "slug": "smm-panel-satin-alirken-dikkat-edilecekler",
       "title": "SMM Panel Satın Alırken Dikkat Edilmesi Gerekenler",
-      "url": "articles/makale-07.html"
+      "url": "articles/smm-panel-satin-alirken-dikkat-edilecekler.html"
     },
     {
       "id": 8,
-      "slug": "makale-08",
+      "slug": "smm-panel-fiyatlari-nasil-belirlenir",
       "title": "SMM Panel Fiyatları Nasıl Belirlenir? Birim Maliyet Rehberi",
-      "url": "articles/makale-08.html"
+      "url": "articles/smm-panel-fiyatlari-nasil-belirlenir.html"
     },
     {
       "id": 9,
-      "slug": "makale-09",
+      "slug": "ucuz-smm-panel-fiyatlari-ve-toplam-maliyet",
       "title": "Ucuz SMM Panel Fiyatları: Etiket Fiyatı ve Toplam Maliyet",
-      "url": "articles/makale-09.html"
+      "url": "articles/ucuz-smm-panel-fiyatlari-ve-toplam-maliyet.html"
     },
     {
       "id": 10,
-      "slug": "makale-10",
+      "slug": "sosyal-medya-paneli-nedir",
       "title": "Sosyal Medya Paneli Nedir? İşlevleri ve Kullanım Sınırları",
-      "url": "articles/makale-10.html"
+      "url": "articles/sosyal-medya-paneli-nedir.html"
     },
     {
       "id": 11,
-      "slug": "makale-11",
+      "slug": "ucuz-sosyal-medya-paneli-secimi",
       "title": "Ucuz Sosyal Medya Paneli Seçerken Kalite ve Şeffaflık",
-      "url": "articles/makale-11.html"
+      "url": "articles/ucuz-sosyal-medya-paneli-secimi.html"
     },
     {
       "id": 12,
-      "slug": "makale-12",
+      "slug": "sosyal-medya-hizmetleri-nasil-planlanir",
       "title": "Sosyal Medya Hizmetleri Nasıl Planlanır? Hedef ve Ölçüm",
-      "url": "articles/makale-12.html"
+      "url": "articles/sosyal-medya-hizmetleri-nasil-planlanir.html"
     },
     {
       "id": 13,
-      "slug": "makale-13",
+      "slug": "smm-servisleri-nelerdir",
       "title": "SMM Servisleri Nelerdir? Platform ve İşlem Türleri",
-      "url": "articles/makale-13.html"
+      "url": "articles/smm-servisleri-nelerdir.html"
     },
     {
       "id": 14,
-      "slug": "makale-14",
+      "slug": "hizli-smm-panel-ne-demektir",
       "title": "Hızlı SMM Panel Ne Demektir? Başlangıç ve Tamamlanma Süresi",
-      "url": "articles/makale-14.html"
+      "url": "articles/hizli-smm-panel-ne-demektir.html"
     },
     {
       "id": 15,
-      "slug": "makale-15",
+      "slug": "otomatik-smm-panel-nedir",
       "title": "Otomatik SMM Panel: Sipariş Otomasyonu ve İnsan Kontrolü",
-      "url": "articles/makale-15.html"
+      "url": "articles/otomatik-smm-panel-nedir.html"
     },
     {
       "id": 16,
-      "slug": "makale-16",
+      "slug": "smm-panel-api-nedir",
       "title": "SMM Panel API Nedir? Entegrasyon Öncesi Teknik Kontroller",
-      "url": "articles/makale-16.html"
+      "url": "articles/smm-panel-api-nedir.html"
     },
     {
       "id": 17,
-      "slug": "makale-17",
+      "slug": "smm-api-panel-entegrasyonu",
       "title": "SMM API Panel Entegrasyonu: Sipariş, Bakiye ve Durum Akışı",
-      "url": "articles/makale-17.html"
+      "url": "articles/smm-api-panel-entegrasyonu.html"
     },
     {
       "id": 18,
-      "slug": "makale-18",
+      "slug": "smm-bayilik-nedir",
       "title": "SMM Bayilik Nedir? Ajanslar İçin Operasyon ve Müşteri Yönetimi",
-      "url": "articles/makale-18.html"
+      "url": "articles/smm-bayilik-nedir.html"
     },
     {
       "id": 19,
-      "slug": "makale-19",
+      "slug": "smm-bayilik-paneli-secimi",
       "title": "SMM Bayilik Paneli Seçimi: Servis Kataloğu ve İş Akışı",
-      "url": "articles/makale-19.html"
+      "url": "articles/smm-bayilik-paneli-secimi.html"
     },
     {
       "id": 20,
-      "slug": "makale-20",
+      "slug": "reseller-smm-panel-modeli",
       "title": "Reseller SMM Panel Modeli: Yeniden Satışta Maliyet ve Sorumluluk",
-      "url": "articles/makale-20.html"
+      "url": "articles/reseller-smm-panel-modeli.html"
     },
     {
       "id": 21,
-      "slug": "makale-21",
+      "slug": "takipci-paneli-secimi",
       "title": "Takipçi Paneli Seçimi: Profil Hedefi ve Servis Açıklaması",
-      "url": "articles/makale-21.html"
+      "url": "articles/takipci-paneli-secimi.html"
     },
     {
       "id": 22,
-      "slug": "makale-22",
+      "slug": "en-iyi-takipci-paneli-nasil-secilir",
       "title": "En İyi Takipçi Paneli Nasıl Değerlendirilir?",
-      "url": "articles/makale-22.html"
+      "url": "articles/en-iyi-takipci-paneli-nasil-secilir.html"
     },
     {
       "id": 23,
-      "slug": "makale-23",
+      "slug": "hizli-takipci-paneli",
       "title": "Hızlı Takipçi Paneli: Limit, Başlangıç ve Teslimat Beklentisi",
-      "url": "articles/makale-23.html"
+      "url": "articles/hizli-takipci-paneli.html"
     },
     {
       "id": 24,
-      "slug": "makale-24",
+      "slug": "takipci-satin-alma-rehberi",
       "title": "Takipçi Satın Alma Hakkında Bilinmesi Gerekenler",
-      "url": "articles/makale-24.html"
+      "url": "articles/takipci-satin-alma-rehberi.html"
     },
     {
       "id": 25,
-      "slug": "makale-25",
+      "slug": "ucuz-takipci-satin-alma",
       "title": "Ucuz Takipçi Satın Alma: Fiyat, Miktar ve Güvenlik Dengesi",
-      "url": "articles/makale-25.html"
+      "url": "articles/ucuz-takipci-satin-alma.html"
     },
     {
       "id": 26,
-      "slug": "makale-26",
+      "slug": "smm-panel-nedir-ne-ise-yarar",
       "title": "SMM Panel Nedir ve Ne İşe Yarar? Yeni Başlayanlar İçin",
-      "url": "articles/makale-26.html"
+      "url": "articles/smm-panel-nedir-ne-ise-yarar.html"
     },
     {
       "id": 27,
-      "slug": "makale-27",
+      "slug": "smm-panel-nasil-calisir-ve-kullanilir",
       "title": "SMM Panel Nasıl Çalışır ve Nasıl Kullanılır? İlk Sipariş Rehberi",
-      "url": "articles/makale-27.html"
+      "url": "articles/smm-panel-nasil-calisir-ve-kullanilir.html"
     },
     {
       "id": 28,
-      "slug": "makale-28",
+      "slug": "guvenilir-smm-panel-secimi-10-kontrol",
       "title": "Güvenilir SMM Panel Nasıl Seçilir? 10 Maddelik Değerlendirme",
-      "url": "articles/makale-28.html"
+      "url": "articles/guvenilir-smm-panel-secimi-10-kontrol.html"
     },
     {
       "id": 29,
-      "slug": "makale-29",
+      "slug": "smm-panel-karsilastirma-tablosu",
       "title": "SMM Panel Karşılaştırma Tablosu Nasıl Hazırlanır?",
-      "url": "articles/makale-29.html"
+      "url": "articles/smm-panel-karsilastirma-tablosu.html"
     },
     {
       "id": 30,
-      "slug": "makale-30",
+      "slug": "smm-panel-operasyon-yonetimi",
       "title": "SMM Panel Operasyon Yönetimi: Sağlayıcı, Otomasyon, Sipariş, Bakiye ve Refill",
-      "url": "articles/makale-30.html"
+      "url": "articles/smm-panel-operasyon-yonetimi.html"
     }
   ]
 }
