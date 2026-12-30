@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Publish one additional article per day and rebuild sitemap feeds."""
+"""Publish one additional article per day and rebuild the canonical XML sitemap."""
 from datetime import date, datetime
 import json
 import xml.etree.ElementTree as ET
@@ -29,10 +29,6 @@ for loc in urls:
     ET.SubElement(node, f"{{{namespace}}}loc").text = loc
     ET.SubElement(node, f"{{{namespace}}}lastmod").text = TODAY.isoformat()
 ET.indent(urlset, space="  ")
-tree = ET.ElementTree(urlset)
-for filename in ("sitemap.xml", "sitemap-alt.xml"):
-    tree.write(filename, encoding="UTF-8", xml_declaration=True)
-
-Path("sitemap.txt").write_text("\n".join(urls) + "\n", encoding="utf-8")
+ET.ElementTree(urlset).write("sitemap.xml", encoding="UTF-8", xml_declaration=True)
 print(f"Published {limit}/{len(data['articles'])} articles")
-print(f"Rebuilt XML and text sitemaps with {len(urls)} URLs")
+print(f"Rebuilt sitemap.xml with {len(urls)} URLs")
